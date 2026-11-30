@@ -1,0 +1,9 @@
+warehouse_id,warehouse_name,region,city,storage_capacity_units
+WH01,Delhi Distribution Centre,North,Delhi,39793
+WH02,Bengaluru Distribution Centre,South,Bengaluru,27082
+WH03,Kolkata Distribution Centre,East,Kolkata,62217
+WH04,Mumbai Distribution Centre,West,Mumbai,36643
+WH05,Nagpur Distribution Centre,Central,Nagpur,64424
+WH06,Jaipur Distribution Centre,North,Jaipur,35098
+WH07,Hyderabad Distribution Centre,South,Hyderabad,29461
+WH08,Pune Distribution Centre,West,Pune,60362
