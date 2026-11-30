@@ -1,0 +1,114 @@
+[1] 50000    30
+      order_id       order_date           order_year    order_month        order_region  
+ Length   :50000   Min.   :2024-01-01   Min.   :2024   Min.   : 1.000   Length   :50000  
+ N.unique :50000   1st Qu.:2024-09-17   1st Qu.:2024   1st Qu.: 3.000   N.unique :    5  
+ N.blank  :    0   Median :2025-06-05   Median :2025   Median : 6.000   N.blank  :    0  
+ Min.nchar:    9   Mean   :2025-06-03   Mean   :2025   Mean   : 6.265   Min.nchar:    4  
+ Max.nchar:    9   3rd Qu.:2026-02-18   3rd Qu.:2026   3rd Qu.: 9.000   Max.nchar:    7  
+                   Max.   :2026-10-31   Max.   :2026   Max.   :12.000                    
+
+   order_priority    order_channel     payment_method     customer_id      customer_type  
+ Length   :50000   Length   :50000   Length   :50000   Length   :50000   Length   :50000  
+ N.unique :    4   N.unique :    5   N.unique :    5   N.unique :11795   N.unique :    3  
+ N.blank  :    0   N.blank  :    0   N.blank  :    0   N.blank  :    0   N.blank  :    0  
+ Min.nchar:    3   Min.nchar:    7   Min.nchar:    3   Min.nchar:    8   Min.nchar:    6  
+ Max.nchar:    8   Max.nchar:   11   Max.nchar:   16   Max.nchar:    8   Max.nchar:   14  
+                                                                                          
+
+  customer_region    customer_city      warehouse_id     warehouse_name   warehouse_region
+ Length   :50000   Length   :50000   Length   :50000   Length   :50000   Length   :50000  
+ N.unique :    5   N.unique :   20   N.unique :    5   N.unique :    5   N.unique :    5  
+ N.blank  :    0   N.blank  :    0   N.blank  :    0   N.blank  :    0   N.blank  :    0  
+ Min.nchar:    4   Min.nchar:    4   Min.nchar:    4   Min.nchar:   25   Min.nchar:    4  
+ Max.nchar:    7   Max.nchar:   11   Max.nchar:    4   Max.nchar:   29   Max.nchar:    7  
+                                                                                          
+
+ total_line_items  total_units    order_value_inr     average_discount_pct    shipment_id   
+ Min.   :1.000    Min.   : 1.00   Min.   :    76.58   Min.   :0.00000      Length   :50000  
+ 1st Qu.:2.000    1st Qu.: 7.00   1st Qu.:  4122.56   1st Qu.:0.01500      N.unique :50000  
+ Median :2.000    Median :11.00   Median :  7626.14   Median :0.03000      N.blank  :    0  
+ Mean   :2.494    Mean   :11.24   Mean   :  9692.48   Mean   :0.03487      Min.nchar:    9  
+ 3rd Qu.:3.000    3rd Qu.:15.00   3rd Qu.: 12706.78   3rd Qu.:0.05000      Max.nchar:    9  
+ Max.   :4.000    Max.   :32.00   Max.   :109661.09   Max.   :0.15000                       
+
+      carrier        ship_date          promised_delivery_date actual_delivery_date  shipment_status 
+ Length   :50000   Min.   :2024-01-01   Min.   :2024-01-05     Length   :50000      Length   :50000  
+ N.unique :    5   1st Qu.:2024-09-18   1st Qu.:2024-09-22     N.unique : 1046      N.unique :    3  
+ N.blank  :    0   Median :2025-06-07   Median :2025-06-11     N.blank  :    0      N.blank  :    0  
+ Min.nchar:    4   Mean   :2025-06-04   Mean   :2025-06-08     Min.nchar:    4      Min.nchar:    9  
+ Max.nchar:   12   3rd Qu.:2026-02-19   3rd Qu.:2026-02-23     Max.nchar:   10      Max.nchar:   10  
+                   Max.   :2026-11-02   Max.   :2026-11-08                                           
+
+   lead_time_days      delay_days    shipping_cost_inr late_delivery_flag on_time_delivery_flag
+ Length   :50000   Length   :50000   Length   :50000   Length   :50000    Length   :50000      
+ N.unique :   12   N.unique :   15   N.unique :24905   N.unique :    3    N.unique :    3      
+ N.blank  :    0   N.blank  :    0   N.blank  :    0   N.blank  :    0    N.blank  :    0      
+ Min.nchar:    3   Min.nchar:    3   Min.nchar:    4   Min.nchar:    1    Min.nchar:    1      
+ Max.nchar:    4   Max.nchar:    4   Max.nchar:    6   Max.nchar:    4    Max.nchar:    4      
+                                                                                               
+
+spc_tbl_ [50,000 × 30] (S3: spec_tbl_df/tbl_df/tbl/data.frame)
+ $ order_id              : chr [1:50000] "ORD000001" "ORD000002" "ORD000003" "ORD000004" ...
+ $ order_date            : Date[1:50000], format: "2026-06-26" "2025-12-22" "2026-07-05" ...
+ $ order_year            : num [1:50000] 2026 2025 2026 2024 2026 ...
+ $ order_month           : num [1:50000] 6 12 7 5 10 7 8 5 6 6 ...
+ $ order_region          : chr [1:50000] "Central" "Central" "East" "West" ...
+ $ order_priority        : chr [1:50000] "High" "Standard" "Standard" "Standard" ...
+ $ order_channel         : chr [1:50000] "Mobile App" "Marketplace" "Mobile App" "Mobile App" ...
+ $ payment_method        : chr [1:50000] "Debit Card" "Credit Card" "UPI" "Credit Card" ...
+ $ customer_id           : chr [1:50000] "CUS09391" "CUS01474" "CUS03457" "CUS10149" ...
+ $ customer_type         : chr [1:50000] "Retail" "Retail" "Retail" "Small Business" ...
+ $ customer_region       : chr [1:50000] "Central" "Central" "East" "West" ...
+ $ customer_city         : chr [1:50000] "Chennai" "Raipur" "Indore" "Nagpur" ...
+ $ warehouse_id          : chr [1:50000] "WH05" "WH05" "WH03" "WH04" ...
+ $ warehouse_name        : chr [1:50000] "Nagpur Distribution Centre" "Nagpur Distribution Centre" "Kolkata Distribution Centre" "Mumbai Distribution Centre" ...
+ $ warehouse_region      : chr [1:50000] "Central" "Central" "East" "West" ...
+ $ total_line_items      : num [1:50000] 2 4 3 2 2 2 3 4 1 3 ...
+ $ total_units           : num [1:50000] 10 13 11 14 9 9 9 13 8 19 ...
+ $ order_value_inr       : num [1:50000] 2438 32222 7841 13754 3712 ...
+ $ average_discount_pct  : num [1:50000] 0.03 0.045 0.0333 0.075 0.025 ...
+ $ shipment_id           : chr [1:50000] "SHP000001" "SHP000002" "SHP000003" "SHP000004" ...
+ $ carrier               : chr [1:50000] "Ecom Express" "Delhivery" "Ecom Express" "India Post" ...
+ $ ship_date             : Date[1:50000], format: "2026-06-28" "2025-12-22" "2026-07-06" ...
+ $ promised_delivery_date: Date[1:50000], format: "2026-07-02" "2025-12-28" "2026-07-11" ...
+ $ actual_delivery_date  : chr [1:50000] "2026-07-04" "2025-12-27" "NULL" "2024-06-03" ...
+ $ shipment_status       : chr [1:50000] "Delivered" "Delivered" "In Transit" "Delivered" ...
+ $ lead_time_days        : chr [1:50000] "6.0" "5.0" "NULL" "5.0" ...
+ $ delay_days            : chr [1:50000] "2.0" "-1.0" "NULL" "-1.0" ...
+ $ shipping_cost_inr     : chr [1:50000] "146.39" "218.35" "77.3" "142.14" ...
+ $ late_delivery_flag    : chr [1:50000] "1" "0" "NULL" "0" ...
+ $ on_time_delivery_flag : chr [1:50000] "0" "1" "NULL" "1" ...
+ - attr(*, "spec")=
+  .. cols(
+  ..   order_id = col_character(),
+  ..   order_date = col_date(format = ""),
+  ..   order_year = col_double(),
+  ..   order_month = col_double(),
+  ..   order_region = col_character(),
+  ..   order_priority = col_character(),
+  ..   order_channel = col_character(),
+  ..   payment_method = col_character(),
+  ..   customer_id = col_character(),
+  ..   customer_type = col_character(),
+  ..   customer_region = col_character(),
+  ..   customer_city = col_character(),
+  ..   warehouse_id = col_character(),
+  ..   warehouse_name = col_character(),
+  ..   warehouse_region = col_character(),
+  ..   total_line_items = col_double(),
+  ..   total_units = col_double(),
+  ..   order_value_inr = col_double(),
+  ..   average_discount_pct = col_double(),
+  ..   shipment_id = col_character(),
+  ..   carrier = col_character(),
+  ..   ship_date = col_date(format = ""),
+  ..   promised_delivery_date = col_date(format = ""),
+  ..   actual_delivery_date = col_character(),
+  ..   shipment_status = col_character(),
+  ..   lead_time_days = col_character(),
+  ..   delay_days = col_character(),
+  ..   shipping_cost_inr = col_character(),
+  ..   late_delivery_flag = col_character(),
+  ..   on_time_delivery_flag = col_character()
+  .. )
+ - attr(*, "problems")=<pointer: 0x0000017f78519800> 
